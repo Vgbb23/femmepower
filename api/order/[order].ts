@@ -1,4 +1,4 @@
-import { getEnv, sendJson } from '../_fruitfy';
+import { getEnv, sendJson } from '../_fruitfy.js';
 
 type Req = { method?: string; query?: Record<string, string | string[] | undefined> };
 type Res = {

@@ -1,4 +1,4 @@
-import { getEnv, normalizeBody, readUtm, sendJson } from '../_fruitfy';
+import { getEnv, normalizeBody, readUtm, sendJson } from '../_fruitfy.js';
 
 type Req = { method?: string; body?: unknown };
 type Res = {
